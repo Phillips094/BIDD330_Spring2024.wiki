@@ -1,9 +1,17 @@
 Welcome to the BIDD330_Spring2024 wiki!
 
 Felipe Gomez
+
 04/09/2024
+
 BIDD 330A
+
 Module 1
+
+GitHub BIDD 330_Spring2024 Link: https://github.com/Phillips094/BIDD330_Spring2024
+
+Power BI Service Workspace Application Link: [BIDD330 HW1 fdgomez - Power BI](https://app.powerbi.com/groups/777f92d5-bef3-4145-92de-7ca2a66d192b/reports/469e98aa-6209-493d-b1a7-9ff7928d4d43/ReportSection?experience=power-bi)
+
 
 Power BI Application Development
 Introduction:
